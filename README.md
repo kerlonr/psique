@@ -37,6 +37,11 @@ curl -s http://127.0.0.1:8098/api/saude     # {"ok":true}
 grep ^ADMIN_ .env
 ```
 
+Abra **http://localhost:8098** (o cookie de sessão só funciona em `localhost` ou HTTPS). De outro computador:
+```bash
+ssh -L 8098:127.0.0.1:8098 usuario@SEU_SERVIDOR
+```
+
 ### 4. Publicar na internet (opcional)
 Precisa do `cloudflared` no host, já logado no seu domínio (`cloudflared tunnel login`).
 1. Em `scripts/criar-tunel.sh`, ajuste `HOST` para o seu endereço, e o mesmo em `hostname` de `deploy/cloudflared.yml`.
