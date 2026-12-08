@@ -1,0 +1,105 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Psique — Banco de Dados</title><style>
+@font-face{font-family:In;src:url(fonts/inter-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:In;src:url(fonts/inter-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:In;src:url(fonts/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Mo;src:url(fonts/jetbrains-mono-latin-400-normal.woff2)}
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:#0c0b09;color:#ece6dc;font:400 22px/1.5 In,system-ui,sans-serif}
+section{width:1280px;height:720px;padding:72px 88px;position:relative;overflow:hidden;break-after:page;background:#0c0b09}
+section[data-n]::after{content:attr(data-n);position:absolute;right:40px;bottom:28px;color:#756d61;font:16px Mo}
+.k{color:#f5b14c;font:16px Mo;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+h1{font-size:132px;font-weight:600;letter-spacing:-.045em;line-height:1}
+h2{font-size:44px;font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.t2{color:#a89f91}
+.center{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.cols{display:grid;gap:24px}
+.card{background:#151310;border:1px solid #3a352d;border-radius:18px;padding:30px 32px}
+.card h3{font-size:24px;font-weight:600;margin-bottom:8px;line-height:1.3}
+.card p{color:#a89f91;font-size:20px}
+.num b{display:block;font-size:92px;font-weight:600;color:#f5b14c;letter-spacing:-.045em;line-height:1.1}
+.num span{color:#a89f91;font-size:22px}
+.shot{position:absolute;left:412px;top:94px;width:792px;height:531px;border:1px solid #3a352d;border-radius:14px;overflow:hidden;box-shadow:0 24px 70px #000}
+.shot img{display:block;width:944px;margin-left:-152px}
+.side{width:290px;height:576px;display:flex;flex-direction:column;justify-content:center}
+.side ul{list-style:none;margin-top:36px}
+.side li{padding:16px 0;border-top:1px solid #3a352d;color:#a89f91;font-size:20px}
+pre{font:19px/1.8 Mo;background:#151310;border:1px solid #3a352d;border-radius:18px;padding:30px 34px;color:#ece6dc}
+pre i{font-style:normal;color:#f5b14c}
+.chip{font:18px Mo;color:#f5b14c}
+svg{display:block}
+svg text{fill:#ece6dc;font:500 20px In}
+svg .s{fill:#a89f91;font:400 16px In}
+svg .m{font:400 17px Mo}
+svg .c{fill:#a89f91;font:400 15px Mo}
+svg rect{fill:#151310;stroke:#3a352d;stroke-width:1.5}
+svg rect.h{stroke:#f5b14c}
+svg rect.z{fill:none;stroke:#4a4437;stroke-dasharray:6 7}
+svg path{fill:none;stroke:#8d8374;stroke-width:1.8}
+svg path.a{marker-end:url(#s)}
+</style></head><body><section class="center"><img src="img/psique.svg" style="width:104px;height:104px;margin-bottom:20px">
+<h1>Psique</h1>
+<p class="t2" style="font-size:28px;margin-top:20px">Portal de consulta às Referências Técnicas do CREPOP</p>
+<p style="margin-top:64px;font-weight:500">Kerlon Ribeiro</p>
+<p class="chip" style="margin-top:6px">Banco de Dados · SETREM 2026</p></section>
+<section data-n="2" class=""><div class="k">O projeto</div><h2>Encontrar o trecho certo em milhares de páginas</h2>
+<p class="t2" style="font-size:25px;margin-top:20px;max-width:820px">O Psique reúne as publicações em um só lugar, busca por palavra, abre na página exata e monta a citação ABNT.</p>
+<div class="cols num" style="grid-template-columns:1fr 1.3fr 1fr;margin-top:110px;border-top:1px solid #3a352d;padding-top:40px">
+<div><b>42</b><span>publicações</span></div><div><b>5.686</b><span>páginas pesquisáveis</span></div><div><b>182</b><span>leis citadas</span></div></div></section>
+<section data-n="3" class=""><div class="side"><div class="k">A plataforma</div><h2>Busca</h2><ul><li>Palavra ou frase, com ou sem acento</li><li>Trecho destacado e número da página</li><li>Filtros por eixo, tipo e fonte</li></ul></div><div class="shot"><img src="img/busca.png"></div></section>
+<section data-n="4" class=""><div class="side"><div class="k">A plataforma</div><h2>Leitor</h2><ul><li>PDF aberto direto na página</li><li>Termos buscados em destaque</li><li>Citar em ABNT ou salvar o trecho</li></ul></div><div class="shot"><img src="img/leitor.png"></div></section>
+<section data-n="5" class=""><div class="k">Perfis de acesso</div><h2>Cada um vê o que precisa</h2><div style="margin-top:48px"><div style="display:grid;grid-template-columns:420px 1fr;padding:25px 0;border-top:1px solid #3a352d;font-size:24px"><b style="font-weight:600">Estudante e profissional</b><span class="t2">Buscam, leem e montam listas de leitura</span></div><div style="display:grid;grid-template-columns:420px 1fr;padding:25px 0;border-top:1px solid #3a352d;font-size:24px"><b style="font-weight:600">Curador</b><span class="t2">Envia PDFs e organiza o acervo</span></div><div style="display:grid;grid-template-columns:420px 1fr;padding:25px 0;border-top:1px solid #3a352d;font-size:24px"><b style="font-weight:600">Gestor</b><span class="t2">Acompanha o uso por um painel agregado</span></div><div style="display:grid;grid-template-columns:420px 1fr;padding:25px 0;border-top:1px solid #3a352d;font-size:24px"><b style="font-weight:600">Encarregado de dados</b><span class="t2">Cuida dos registros de consulta (LGPD)</span></div><div style="display:grid;grid-template-columns:420px 1fr;padding:25px 0;border-top:1px solid #3a352d;font-size:24px"><b style="font-weight:600">Administrador</b><span class="t2">Gerencia usuários e perfis</span></div></div></section>
+<section data-n="6" class=""><div class="k">Arquitetura</div><h2>Roda no meu servidor, publicado por um túnel</h2>
+<svg width="1104" height="350" viewBox="0 0 1104 350" style="margin-top:36px"><defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" style="stroke:#8d8374;stroke-width:1.6;fill:none"/></marker></defs>
+<rect class="z" x="372" y="1" width="731" height="348" rx="20"/><text class="c" x="396" y="34">SERVIDOR LOCAL</text>
+<rect class="" x="0" y="100" width="140" height="80" rx="14"/><text class="" x="70.0" y="137.0" text-anchor="middle">Usuário</text><text class="s" x="70.0" y="163.0" text-anchor="middle">navegador</text>
+<rect class="" x="182" y="100" width="150" height="80" rx="14"/><text class="" x="257.0" y="137.0" text-anchor="middle">Cloudflare</text><text class="s" x="257.0" y="163.0" text-anchor="middle">HTTPS</text>
+<rect class="" x="396" y="100" width="174" height="80" rx="14"/><text class="" x="483.0" y="137.0" text-anchor="middle">cloudflared</text><text class="s" x="483.0" y="163.0" text-anchor="middle">túnel</text>
+<rect class="" x="630" y="100" width="174" height="80" rx="14"/><text class="" x="717.0" y="137.0" text-anchor="middle">nginx</text><text class="s" x="717.0" y="163.0" text-anchor="middle">+ React</text>
+<rect class="" x="904" y="100" width="174" height="80" rx="14"/><text class="" x="991.0" y="137.0" text-anchor="middle">API</text><text class="s" x="991.0" y="163.0" text-anchor="middle">FastAPI</text>
+<rect class="" x="630" y="242" width="174" height="80" rx="14"/><text class="" x="717.0" y="279.0" text-anchor="middle">Ollama</text><text class="s" x="717.0" y="305.0" text-anchor="middle">IA local</text>
+<rect class="h" x="904" y="242" width="174" height="80" rx="14"/><text class="" x="991.0" y="279.0" text-anchor="middle">PostgreSQL 16</text><text class="s" x="991.0" y="305.0" text-anchor="middle">banco de dados</text>
+<path class="a" d="M140 140H180"/><path class="a" style="marker-start:url(#s)" d="M334 140H394"/><path class="a" d="M570 140H628"/><path class="a" d="M804 140H902"/>
+<path class="a" d="M991 180V240"/><path class="a" d="M940 180V212H717V240"/>
+</svg>
+<div class="cols" style="grid-template-columns:repeat(3,1fr);margin-top:36px">
+<div><b style="font-weight:600">Docker Compose</b><p class="t2" style="font-size:19px">aplicação e banco em containers</p></div>
+<div><b style="font-weight:600">Cloudflare Tunnel</b><p class="t2" style="font-size:19px">conexão de saída, sem abrir porta</p></div>
+<div><b style="font-weight:600">Intel i5-8400 · 8 GB</b><p class="t2" style="font-size:19px">sem placa de vídeo dedicada</p></div></div></section>
+<section data-n="7" class=""><div class="k">Modelo de dados</div><h2>19 tabelas; estas são as principais</h2>
+<svg width="1104" height="446" viewBox="0 0 1104 446" style="margin-top:40px">
+<rect class="" x="0" y="20" width="196" height="60" rx="14"/><text class="m" x="98.0" y="56.0" text-anchor="middle">obra</text><rect class="h" x="302" y="20" width="196" height="60" rx="14"/><text class="m" x="400.0" y="56.0" text-anchor="middle">publicacao</text><rect class="" x="604" y="20" width="196" height="60" rx="14"/><text class="m" x="702.0" y="56.0" text-anchor="middle">versao_arquivo</text><rect class="h" x="906" y="20" width="196" height="60" rx="14"/><text class="m" x="1004.0" y="56.0" text-anchor="middle">pagina</text>
+<path d="M196 50H302M498 50H604M800 50H906"/>
+<text class="c" x="210" y="40" text-anchor="middle">1</text><text class="c" x="288" y="40" text-anchor="middle">N</text><text class="c" x="512" y="40" text-anchor="middle">1</text><text class="c" x="590" y="40" text-anchor="middle">N</text><text class="c" x="814" y="40" text-anchor="middle">1</text><text class="c" x="892" y="40" text-anchor="middle">N</text>
+<rect class="" x="302" y="190" width="196" height="60" rx="14"/><text class="m" x="400.0" y="226.0" text-anchor="middle">eixo_tematico</text><rect class="" x="604" y="190" width="196" height="60" rx="14"/><text class="m" x="702.0" y="226.0" text-anchor="middle">lei</text>
+<path d="M400 80V190M940 80V220H800"/>
+<text class="c" x="418" y="102" text-anchor="middle">N</text><text class="c" x="418" y="180" text-anchor="middle">N</text><text class="c" x="924" y="102" text-anchor="middle">N</text><text class="c" x="816" y="210" text-anchor="middle">N</text>
+<text class="s" x="416" y="140">classificacao_eixo</text><text class="s" x="870" y="244" text-anchor="middle">citacao_lei</text>
+<rect class="h" x="0" y="360" width="196" height="60" rx="14"/><text class="m" x="98.0" y="396.0" text-anchor="middle">usuario</text><rect class="" x="302" y="360" width="196" height="60" rx="14"/><text class="m" x="400.0" y="396.0" text-anchor="middle">lista_leitura</text><rect class="" x="604" y="360" width="196" height="60" rx="14"/><text class="m" x="702.0" y="396.0" text-anchor="middle">trecho_salvo</text><rect class="" x="0" y="190" width="196" height="60" rx="14"/><text class="m" x="98.0" y="226.0" text-anchor="middle">registro_consulta</text>
+<path d="M196 390H302M498 390H604M98 360V250"/>
+<text class="c" x="210" y="380" text-anchor="middle">1</text><text class="c" x="288" y="380" text-anchor="middle">N</text><text class="c" x="512" y="380" text-anchor="middle">1</text><text class="c" x="590" y="380" text-anchor="middle">N</text><text class="c" x="114" y="350" text-anchor="middle">1</text><text class="c" x="114" y="270" text-anchor="middle">N</text>
+<path d="M800 390H1004V80"/><text class="c" x="816" y="380" text-anchor="middle">N</text><text class="c" x="1020" y="102" text-anchor="middle">1</text>
+</svg></section>
+<section data-n="8" class=""><div class="k">Busca</div><h2>Texto completo dentro do próprio PostgreSQL</h2>
+<div class="cols" style="grid-template-columns:repeat(3,1fr);margin-top:44px">
+<div class="card"><h3><span class="chip" style="font-size:22px">tsvector</span></h3><p>Coluna gerada a partir do texto de cada página</p></div>
+<div class="card"><h3><span class="chip" style="font-size:22px">pt_unaccent</span></h3><p>Ignora acentos e busca pelo radical da palavra</p></div>
+<div class="card"><h3><span class="chip" style="font-size:22px">índice GIN</span></h3><p>Acha as páginas sem varrer a tabela inteira</p></div></div>
+<pre style="margin-top:24px"><i>SELECT</i> numero_pdf, ts_rank_cd(busca, q) <i>AS</i> relevancia
+<i>FROM</i>   pagina, websearch_to_tsquery('pt_unaccent', :termo) q
+<i>WHERE</i>  vigente <i>AND</i> busca @@ q
+<i>ORDER BY</i> relevancia <i>DESC LIMIT</i> 20;</pre></section>
+<section data-n="9" class=""><div class="k">Integridade e segurança</div><h2>Regras garantidas pelo banco</h2><div class="cols" style="grid-template-columns:repeat(3,1fr);margin-top:56px"><div class="card" style="min-height:188px"><h3>Sem PDF repetido</h3><p>UNIQUE no hash SHA-256 de cada arquivo</p></div><div class="card" style="min-height:188px"><h3>Uma versão vigente</h3><p>Índice único parcial por publicação</p></div><div class="card" style="min-height:188px"><h3>Histórico preservado</h3><p>Trigger impede apagar uma versão</p></div><div class="card" style="min-height:188px"><h3>Menor privilégio</h3><p>A API usa um papel sem permissão de DDL</p></div><div class="card" style="min-height:188px"><h3>Privacidade</h3><p>Consultas anonimizadas após 90 dias</p></div><div class="card" style="min-height:188px"><h3>Backup</h3><p>pg_dump automático todos os dias</p></div></div></section>
+<section data-n="10" class=""><div class="k">Inteligência artificial</div><h2>Um modelo pequeno, rodando localmente</h2>
+<div class="cols" style="grid-template-columns:460px 1fr;margin-top:52px;gap:56px">
+<div class="card" style="padding:38px 40px"><div style="font:36px Mo;color:#f5b14c">qwen2.5:3b</div>
+<p style="margin-top:18px;font-size:22px;line-height:2">3,1 bilhões de parâmetros<br>Quantização Q4_K_M · ~2 GB<br>Servido pelo Ollama<br>Somente CPU</p></div>
+<div><div style="border-top:1px solid #3a352d;padding:28px 0"><h3 style="font-weight:600;font-size:26px">Sugere eixos temáticos</h3><p class="t2">O curador confirma ou rejeita</p></div>
+<div style="border-top:1px solid #3a352d;padding:28px 0"><h3 style="font-weight:600;font-size:26px">Confere o título no envio</h3><p class="t2">Avisa quando o PDF não parece condizer</p></div>
+<p style="border-top:1px solid #3a352d;padding-top:28px;color:#f5b14c">Não é um chat: a busca é feita só pelo banco.</p></div></div></section>
+<section data-n="11" class="center"><div class="k">Importante</div>
+<h2 style="font-size:56px;max-width:900px">O projeto não teve a participação das psicólogas</h2></section>
+<section class="center"><img src="img/psique.svg" style="width:88px;height:88px;margin-bottom:28px">
+<h2 style="font-size:76px">Obrigado!</h2>
+<p class="t2" style="font-size:28px;margin-top:12px">Perguntas?</p>
+<p class="chip" style="margin-top:56px;font-size:22px">psique.kerlonr.com.br</p></section></body></html>

@@ -13,7 +13,7 @@ cp .env.example .env
 nano .env                 # preencha todas as variáveis (veja a tabela abaixo)
 chmod 600 .env
 
-# 3. PDFs (ficam fora do git)
+# 3. PDFs (já estão em dados/acervo; para restaurar o banco pronto use scripts/restaurar.sh)
 mkdir -p dados/acervo
 # copie os 41 PDFs para dados/acervo/ (scp do PC)
 

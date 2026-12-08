@@ -2,7 +2,7 @@
 
 **Data:** 2026-12-07
 **Base auditada:** commit `cc1ce80` + alterações ainda não commitadas (upload de PDF: `api/app/routers/upload.py`, `api/app/services/upload.py`, `web/src/components/EnviarPdf.tsx`, `web/nginx.conf`, `docker-compose.yml`, `api/app/main.py`).
-**Servidor:** `192.168.1.150`, `~/projects/psique`, verificado só com comandos de leitura (`ss`, `stat`, `docker compose ps/images`, `pip list` dentro do container).
+**Servidor:** `SEU_SERVIDOR`, `~/projects/psique`, verificado só com comandos de leitura (`ss`, `stat`, `docker compose ps/images`, `pip list` dentro do container).
 **Método:** revisão do código-fonte e da configuração, consulta de avisos públicos (CVE) das versões instaladas. Nenhum ataque, carga, sonda contra o site público ou alteração foi feito. Nenhum segredo foi lido ou copiado: do `.env` só se verificou permissão, presença de chaves e tamanho da `SECRET_KEY`.
 
 ---

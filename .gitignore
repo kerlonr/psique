@@ -1,5 +1,4 @@
 .env
-dados/acervo/
 dados/versoes/
 deploy/tunnel.json
 node_modules/

@@ -30,7 +30,7 @@ Nada obrigatório. Para mudar algo: ver docs/00-COMO-USAR.md (seção "Operar o 
 ## Como verificar
 
 - Site: `bash scripts/smoke.sh`
-- Testes: `ssh 192.168.1.150 'cd ~/projects/psique && docker compose run --rm cli python -m pytest -q'`
-- Carga do servidor: `ssh 192.168.1.150 'tail ~/projects/psique/logs/vigia.log'`
+- Testes: `ssh SEU_SERVIDOR 'cd ~/projects/psique && docker compose run --rm cli python -m pytest -q'`
+- Carga do servidor: `ssh SEU_SERVIDOR 'tail ~/projects/psique/logs/vigia.log'`
 
-- Servidor: `ssh 192.168.1.150 'cd ~/projects/psique && docker compose ps'`
+- Servidor: `ssh SEU_SERVIDOR 'cd ~/projects/psique && docker compose ps'`

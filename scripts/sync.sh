@@ -3,7 +3,7 @@
 # Não envia: .git, node_modules, dist, PDFs, .env.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-SERVIDOR="${SERVIDOR:-192.168.1.150}"
+SERVIDOR="${SERVIDOR:-SEU_SERVIDOR}"
 tar --exclude=./.git --exclude=node_modules --exclude=./dados/acervo --exclude=./dados/versoes --exclude=./backups \
     --exclude=./deploy/tunnel.json --exclude=dist \
     --exclude=./.env --exclude=__pycache__ --exclude=./.superpowers --exclude=.pytest_cache \

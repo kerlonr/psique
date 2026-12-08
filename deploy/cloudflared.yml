@@ -1,5 +1,5 @@
 # Túnel "psique" (conta kerlonr.com.br). Criado por scripts/criar-tunel.sh.
-tunnel: 5d2cd917-3115-4cfe-adaa-a58c49cb0a19
+tunnel: ID-DO-TUNEL
 credentials-file: /etc/cloudflared/tunnel.json
 no-autoupdate: true
 ingress:

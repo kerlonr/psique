@@ -19,7 +19,7 @@ Peça ao agente a resposta curta (arquivo:linha e veredito), não o despejo de a
 
 ## Regras do projeto
 
-- Testes e builds rodam no servidor (`ssh 192.168.1.150`), que tem o Docker e o banco.
+- Testes e builds rodam no servidor (`ssh SEU_SERVIDOR`), que tem o Docker e o banco.
 - Testes: `docker compose run --rm cli python -m pytest -q` (usa o banco `psique_test`).
 - Publicar: `bash scripts/deploy.sh` (envia, reconstrói, roda o smoke). Confirme com o dono antes e faça backup do banco.
 - Servidor compartilhado, 6 CPUs e 8 GB: Ollama sempre com `num_thread: 2`.

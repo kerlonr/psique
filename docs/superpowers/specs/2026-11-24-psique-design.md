@@ -23,7 +23,7 @@ borboleta.
   rastreado até uma tabela, um endpoint e um teste (matriz em `docs/09-rastreabilidade.md`).
 - Tomar posição documentada nos 4 conflitos do relatório (seção 6).
 - Busca com p95 abaixo de 300 ms no acervo atual (meta interna; o requisito é 2 s).
-- Rodar em `192.168.1.150` via `docker compose`, publicado em `https://psique.kerlonr.com.br`.
+- Rodar em `SEU_SERVIDOR` via `docker compose`, publicado em `https://psique.kerlonr.com.br`.
 - Visual dark minimalista no estilo Termius/Prism, com acento âmbar.
 - Documentação completa em português.
 

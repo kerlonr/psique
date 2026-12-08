@@ -38,7 +38,7 @@ O primeiro administrador é criado automaticamente pelo comando `seed`, com o e-
 Para ver essas duas linhas, abra um terminal no seu PC (Git Bash ou PowerShell) e rode:
 
 ```bash
-ssh 192.168.1.150 'grep ADMIN_ ~/projects/psique/.env'
+ssh SEU_SERVIDOR 'grep ADMIN_ ~/projects/psique/.env'
 ```
 
 Você deve ver duas linhas, `ADMIN_EMAIL=...` e `ADMIN_SENHA=...`. Use esses valores na tela **Entrar**.
@@ -139,14 +139,14 @@ O admin não consegue rebaixar nem desativar a si mesmo (evita ficar sem adminis
 
 ## Operar o servidor
 
-Tudo roda em Docker no servidor `192.168.1.150`, usuário `server`, pasta `~/projects/psique`. Os comandos abaixo, salvo quando disserem "no PC", você roda **dentro do servidor**. Para entrar:
+Tudo roda em Docker no servidor `SEU_SERVIDOR`, usuário `server`, pasta `~/projects/psique`. Os comandos abaixo, salvo quando disserem "no PC", você roda **dentro do servidor**. Para entrar:
 
 ```bash
-ssh 192.168.1.150
+ssh SEU_SERVIDOR
 cd ~/projects/psique
 ```
 
-Ou rode direto do PC, sem entrar: `ssh 192.168.1.150 'cd ~/projects/psique && COMANDO'`.
+Ou rode direto do PC, sem entrar: `ssh SEU_SERVIDOR 'cd ~/projects/psique && COMANDO'`.
 
 ### Ver se está no ar
 
@@ -191,7 +191,7 @@ O que faz: envia o código para o servidor (sem PDFs, sem `.env`), reconstrói a
 
 1. Copie o PDF para a pasta de PDFs do servidor (no PC):
    ```bash
-   scp "MEU ARQUIVO.pdf" 192.168.1.150:projects/psique/dados/acervo/
+   scp "MEU ARQUIVO.pdf" SEU_SERVIDOR:projects/psique/dados/acervo/
    ```
 2. Acrescente uma entrada em `dados/catalogo.yaml` (no PC), copiando o formato das existentes: `arquivo` (nome exato do PDF), `titulo`, `tipo`, `fonte`, `url_oficial`, `data_site`, `data_obra`, `categorias`, `obra` e `edicao`. Duas edições da mesma obra usam o mesmo texto em `obra` e números de `edicao` diferentes.
 3. Envie o catálogo: `bash scripts/deploy.sh` (ou só `bash scripts/sync.sh`).
@@ -282,14 +282,14 @@ Troque `psique-AAAAMMDD-HHMM.dump` pelo arquivo escolhido. O `pg_restore` pode i
 
 Copiar um backup para o seu PC (guarde uma cópia fora do servidor de vez em quando):
 ```bash
-scp 192.168.1.150:projects/psique/backups/psique-AAAAMMDD-HHMM.dump .
+scp SEU_SERVIDOR:projects/psique/backups/psique-AAAAMMDD-HHMM.dump .
 ```
 
 ### Se o site cair
 
 Siga em ordem e pare quando voltar:
 
-1. **O servidor responde?** `ssh 192.168.1.150` não entra: problema de rede ou servidor desligado. Nada do Psique pode ser feito antes disso.
+1. **O servidor responde?** `ssh SEU_SERVIDOR` não entra: problema de rede ou servidor desligado. Nada do Psique pode ser feito antes disso.
 2. **Os containers estão de pé?** `docker compose ps -a`. Se algum está `Exited` ou `unhealthy`, vá ao passo 3. Se nenhum aparece, rode `docker compose up -d`.
 3. **O PDF não abre no leitor (tela em branco)?** Force o recarregamento da página com **Ctrl+Shift+R**; o navegador pode ter guardado o leitor antigo.
 4. **Veja o erro:** `docker compose logs --tail 100 api` (e depois `db`, `web`, `tunnel`).
